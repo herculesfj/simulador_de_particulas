@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simulador de Partículas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas aria-label="área de simulação" role="img"></canvas>
+
+  <section class="hud" aria-live="polite">
+    <h1>Simulador de Partículas</h1>
+
+    <div class="row">
+      <label for="themeColor">Cor tema</label>
+      <input id="themeColor" type="color" value="#008cff" />
+    </div>
+
+    <div class="row">
+      <label>Formas</label>
+      <div class="chips" id="shapes">
+        <label class="chip"><input type="checkbox" value="circle" checked /> Círculos</label>
+        <label class="chip"><input type="checkbox" value="square" checked /> Quadrados</label>
+        <label class="chip"><input type="checkbox" value="triangle" checked /> Triângulos</label>
+        <label class="chip"><input type="checkbox" value="hexagon" checked /> Hexágonos</label>
+      </div>
+    </div>
+
+    <div class="btns">
+      <button id="recolor">Recolorir existentes</button>
+      <button id="reset">Resetar</button>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
